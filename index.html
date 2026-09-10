@@ -1,0 +1,1085 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NightByte ✦ premium digital products, templates & creator resources. Professional Canva templates, AI resources, and content kits designed for creators, entrepreneurs, and online businesses.">
+  <meta property="og:title" content="NightByte ✦ Digital Products, Templates & Creator Resources">
+  <meta property="og:description" content="Premium digital products and templates designed to help creators work faster and build stronger online presence.">
+  <meta property="og:type" content="website">
+  <title>NightByte ✦ Digital Products, Templates & Creator Resources</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #000000;
+      --white: #ffffff;
+      --gray-900: #111111;
+      --gray-800: #1a1a1a;
+      --gray-700: #333333;
+      --gray-600: #666666;
+      --gray-500: #888888;
+      --gray-400: #cccccc;
+      --gray-300: #e5e5e5;
+      --gray-200: #f5f5f5;
+      --gray-100: #fafafa;
+      --gray-50: #fbfbfb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--gray-900);
+      background-color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--white);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    nav {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      color: var(--gray-700);
+    }
+
+    .nav-links a:hover {
+      color: var(--black);
+    }
+
+    .nav-cta {
+      padding: 10px 20px;
+      background-color: var(--black);
+      color: var(--white);
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--gray-900);
+    }
+
+    /* Hamburger Menu (Mobile) */
+    .menu-toggle {
+      display: none;
+      background: none;
+      padding: 8px;
+      margin-left: auto;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background-color: var(--black);
+      margin: 4px 0;
+      transition: 0.3s;
+    }
+
+    /* Hero Section */
+    .hero {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 80px 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      margin: 0 0 12px 0;
+      font-size: clamp(36px, 6vw, 56px);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+      color: var(--black);
+    }
+
+    .hero-eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--gray-600);
+      margin-bottom: 16px;
+    }
+
+    .hero-content p {
+      font-size: 17px;
+      color: var(--gray-700);
+      line-height: 1.8;
+      margin: 28px 0;
+      max-width: 480px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-top: 32px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      padding: 12px 28px;
+      background-color: var(--black);
+      color: var(--white);
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--gray-900);
+    }
+
+    .btn-secondary {
+      padding: 12px 28px;
+      background-color: transparent;
+      color: var(--black);
+      border: 1px solid var(--gray-300);
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--black);
+      background-color: var(--gray-100);
+    }
+
+    .hero-visual {
+      position: relative;
+      aspect-ratio: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-cards {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      perspective: 1200px;
+    }
+
+    .card-mock {
+      position: absolute;
+      background: var(--white);
+      border: 1px solid var(--gray-300);
+      border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+
+    .card-mock-1 {
+      width: 65%;
+      aspect-ratio: 3 / 4;
+      top: 10%;
+      right: 5%;
+      transform: rotateZ(8deg);
+      animation: float1 3s ease-in-out infinite;
+    }
+
+    .card-mock-2 {
+      width: 55%;
+      aspect-ratio: 3 / 4;
+      bottom: 15%;
+      left: 8%;
+      transform: rotateZ(-6deg);
+      animation: float2 3.5s ease-in-out infinite;
+    }
+
+    .card-mock-3 {
+      width: 50%;
+      aspect-ratio: 16 / 9;
+      top: 45%;
+      right: 12%;
+      transform: rotateZ(-3deg);
+      animation: float3 4s ease-in-out infinite;
+    }
+
+    .card-header {
+      height: 12px;
+      background: linear-gradient(90deg, var(--gray-900) 0%, var(--gray-800) 100%);
+    }
+
+    .card-content {
+      padding: 16px;
+      height: calc(100% - 12px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--gray-100);
+    }
+
+    .card-line {
+      height: 8px;
+      background: var(--gray-300);
+      border-radius: 2px;
+      margin-bottom: 8px;
+    }
+
+    .card-line:last-child {
+      margin-bottom: 0;
+    }
+
+    .card-line.short {
+      width: 70%;
+    }
+
+    .card-line.medium {
+      width: 85%;
+    }
+
+    @keyframes float1 {
+      0%, 100% { transform: translateY(0px) rotateZ(8deg); }
+      50% { transform: translateY(-8px) rotateZ(8deg); }
+    }
+
+    @keyframes float2 {
+      0%, 100% { transform: translateY(0px) rotateZ(-6deg); }
+      50% { transform: translateY(-12px) rotateZ(-6deg); }
+    }
+
+    @keyframes float3 {
+      0%, 100% { transform: translateY(0px) rotateZ(-3deg); }
+      50% { transform: translateY(-6px) rotateZ(-3deg); }
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      background-color: var(--gray-100);
+      padding: 60px 24px;
+    }
+
+    .trust-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+    }
+
+    .trust-item h3 {
+      margin: 0 0 12px 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--black);
+    }
+
+    .trust-item p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--gray-700);
+      line-height: 1.6;
+    }
+
+    /* Main Content */
+    main {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 0;
+      border-top: 1px solid var(--gray-200);
+    }
+
+    section:first-of-type {
+      border-top: none;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-header h2 {
+      margin: 0 0 12px 0;
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+      color: var(--black);
+    }
+
+    .section-header p {
+      margin: 0;
+      font-size: 16px;
+      color: var(--gray-700);
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Featured Products */
+    .featured-products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+    }
+
+    .product-card {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--gray-200);
+      transition: all 0.3s ease;
+      background-color: var(--white);
+    }
+
+    .product-card:hover {
+      border-color: var(--gray-400);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    .product-image {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      background-color: var(--gray-200);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gray-400);
+      font-size: 14px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .product-info {
+      padding: 20px;
+    }
+
+    .product-name {
+      margin: 0 0 8px 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--black);
+    }
+
+    .product-description {
+      margin: 0 0 16px 0;
+      font-size: 14px;
+      color: var(--gray-700);
+      line-height: 1.5;
+    }
+
+    .coming-soon-eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--gray-600);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .coming-soon-cta-wrapper {
+      text-align: center;
+      margin-top: 48px;
+    }
+
+    .coming-soon-state {
+      text-align: center;
+      padding: 60px 40px;
+      background-color: var(--gray-100);
+      border-radius: 8px;
+      margin-bottom: 40px;
+    }
+
+    .coming-soon-state h3 {
+      margin: 0 0 12px 0;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--black);
+    }
+
+    .coming-soon-state p {
+      margin: 0;
+      font-size: 16px;
+      color: var(--gray-700);
+    }
+
+    /* Categories */
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .category-card {
+      padding: 40px 28px;
+      border-radius: 8px;
+      border: 1px solid var(--gray-300);
+      background-color: var(--white);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .category-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background-color: var(--black);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    .category-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .category-card:hover {
+      border-color: var(--black);
+      background-color: var(--gray-50);
+    }
+
+    .category-card h3 {
+      margin: 0 0 16px 0;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--black);
+      letter-spacing: -0.01em;
+    }
+
+    .category-card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--gray-700);
+      line-height: 1.65;
+    }
+
+    /* Why NightByte */
+    .why-nightbyte {
+      background-color: var(--gray-100);
+      padding: 60px 24px;
+      margin: 60px -24px 60px -24px;
+    }
+
+    .why-content {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .why-content p {
+      font-size: 16px;
+      color: var(--gray-700);
+      line-height: 1.7;
+      margin: 0 0 40px 0;
+      max-width: 700px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 32px;
+    }
+
+    .feature-block h4 {
+      margin: 0 0 12px 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--black);
+    }
+
+    .feature-block p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--gray-700);
+    }
+
+    /* CTA Section */
+    .trust-statement {
+      text-align: center;
+      padding: 40px 24px;
+      margin: 60px 0;
+      border-top: 1px solid var(--gray-200);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .trust-statement p {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--gray-700);
+      letter-spacing: 0.3px;
+    }
+
+    .cta-section {
+      text-align: center;
+      padding: 100px 24px;
+      background-color: var(--black);
+      color: var(--white);
+      border-radius: 12px;
+      margin: 60px 0;
+    }
+
+    .cta-section h2 {
+      margin: 0 0 20px 0;
+      font-size: clamp(32px, 6vw, 48px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+    }
+
+    .cta-section p {
+      margin: 0 0 40px 0;
+      font-size: 17px;
+      line-height: 1.7;
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+      color: var(--gray-300);
+    }
+
+    .cta-section .btn-primary {
+      background-color: var(--white);
+      color: var(--black);
+    }
+
+    .cta-section .btn-primary:hover {
+      background-color: var(--gray-200);
+    }
+
+    /* FAQ Section */
+    .faq {
+      max-width: 800px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--gray-200);
+      padding: 24px 0;
+    }
+
+    .faq-item:first-child {
+      padding-top: 0;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-question {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--black);
+      margin: 0;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+
+    .faq-question::after {
+      content: '+';
+      font-size: 20px;
+      font-weight: 400;
+      transition: transform 0.3s ease;
+    }
+
+    .faq-item.open .faq-question::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      display: none;
+      font-size: 14px;
+      color: var(--gray-700);
+      line-height: 1.7;
+      margin-top: 16px;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--gray-200);
+      padding: 48px 24px;
+      background-color: var(--white);
+    }
+
+    .footer-content {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .footer-brand h3 {
+      margin: 0 0 8px 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--black);
+    }
+
+    .footer-brand p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--gray-700);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      font-size: 14px;
+    }
+
+    .footer-links a {
+      color: var(--gray-700);
+    }
+
+    .footer-links a:hover {
+      color: var(--black);
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 60px 24px;
+        gap: 40px;
+      }
+
+      .hero-visual {
+        aspect-ratio: 3 / 2;
+        min-height: 300px;
+      }
+
+      .card-mock-1 {
+        width: 70%;
+      }
+
+      .card-mock-2 {
+        width: 60%;
+      }
+
+      .card-mock-3 {
+        width: 55%;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .trust-container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .featured-products {
+        grid-template-columns: 1fr;
+      }
+
+      .categories {
+        grid-template-columns: 1fr;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav {
+        padding: 14px 16px;
+      }
+
+      .brand {
+        font-size: 16px;
+      }
+
+      .hero {
+        padding: 40px 16px;
+      }
+
+      .hero-content h1 {
+        font-size: clamp(24px, 6vw, 36px);
+      }
+
+      section {
+        padding: 40px 0;
+      }
+
+      .section-header {
+        margin-bottom: 32px;
+      }
+
+      .section-header h2 {
+        font-size: clamp(20px, 5vw, 28px);
+      }
+
+      .trust-strip {
+        padding: 40px 16px;
+      }
+
+      main {
+        padding: 0 16px;
+      }
+
+      .why-nightbyte {
+        margin-left: -16px;
+        margin-right: -16px;
+        padding: 40px 16px;
+      }
+
+      .cta-section {
+        padding: 70px 16px;
+        margin: 40px 0;
+      }
+
+      .cta-section h2 {
+        font-size: clamp(24px, 6vw, 32px);
+      }
+
+      .cta-section p {
+        font-size: 15px;
+        margin-bottom: 30px;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-statement {
+        margin: 40px 0;
+        padding: 30px 16px;
+      }
+
+      .trust-statement p {
+        font-size: 15px;
+      }
+
+      .footer-content {
+        gap: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <a href="#" class="brand">NightByte ✦</a>
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <button class="nav-cta" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Explore Products</button>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Digital Products for Creators</div>
+      <h1>Create better. Move faster.</h1>
+      <p>Premium templates, creator resources, and digital tools designed to help you create faster, work smarter, and build a stronger online presence.</p>
+      <div class="hero-ctas">
+        <button class="btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Explore Products</button>
+        <button class="btn-secondary" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Learn More</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-cards">
+        <div class="card-mock card-mock-1">
+          <div class="card-header"></div>
+          <div class="card-content">
+            <div>
+              <div class="card-line medium"></div>
+              <div class="card-line short"></div>
+            </div>
+            <div>
+              <div class="card-line"></div>
+              <div class="card-line medium"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card-mock card-mock-2">
+          <div class="card-header"></div>
+          <div class="card-content">
+            <div>
+              <div class="card-line short"></div>
+              <div class="card-line"></div>
+            </div>
+            <div>
+              <div class="card-line medium"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card-mock card-mock-3">
+          <div class="card-header"></div>
+          <div class="card-content">
+            <div>
+              <div class="card-line"></div>
+              <div class="card-line"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Statement -->
+  <section class="trust-statement">
+    <p>Practical resources. Thoughtful design. Zero unnecessary complexity.</p>
+  </section>
+
+  <!-- Trust Strip -->
+  <section class="trust-strip">
+    <div class="trust-container">
+      <div class="trust-item">
+        <h3>Instant Access</h3>
+        <p>Ready-to-use digital resources delivered immediately after purchase.</p>
+      </div>
+      <div class="trust-item">
+        <h3>Made for Creators</h3>
+        <p>Designed for modern content creators and online businesses.</p>
+      </div>
+      <div class="trust-item">
+        <h3>Easy to Customize</h3>
+        <p>Simple, flexible resources you can adapt to your brand and needs.</p>
+      </div>
+      <div class="trust-item">
+        <h3>Built to Save Time</h3>
+        <p>Spend less time starting from scratch, more time creating.</p>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Featured Products -->
+    <section id="products">
+      <div class="section-header">
+        <div class="coming-soon-eyebrow">The Collection</div>
+        <h2>Digital products, made to move you forward.</h2>
+        <p>We're building a focused collection of premium templates, creator resources, and practical digital tools. The first product is coming soon.</p>
+      </div>
+      <div class="coming-soon-cta-wrapper">
+        <button class="btn-primary" onclick="document.querySelector('.categories').scrollIntoView({behavior:'smooth'})">Explore the Collection</button>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section>
+      <div class="section-header">
+        <h2>Built for the way you create.</h2>
+      </div>
+      <div class="categories">
+        <div class="category-card">
+          <h3>Canva Templates</h3>
+          <p>Create polished social content without starting from zero.</p>
+        </div>
+        <div class="category-card">
+          <h3>AI Resources</h3>
+          <p>Prompts and resources designed to speed up your workflow.</p>
+        </div>
+        <div class="category-card">
+          <h3>Content Kits</h3>
+          <p>Ready-to-use resources for creators and online businesses.</p>
+        </div>
+        <div class="category-card">
+          <h3>Marketing Tools</h3>
+          <p>Practical resources to help you present and promote your work.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why NightByte -->
+    <section class="why-nightbyte">
+      <div class="why-content">
+        <div class="section-header">
+          <h2>Less time creating from scratch. More time creating what matters.</h2>
+        </div>
+        <p>NightByte creates practical digital resources for people building online. Every product should be simple to use, easy to customize, and focused on saving time. We believe good tools help good ideas move faster.</p>
+        <div class="features">
+          <div class="feature-block">
+            <h4>Save Time</h4>
+            <p>Professional templates and resources that accelerate your workflow.</p>
+          </div>
+          <div class="feature-block">
+            <h4>Professional Results</h4>
+            <p>Polished, designed resources that elevate your creative output.</p>
+          </div>
+          <div class="feature-block">
+            <h4>Simple to Use</h4>
+            <p>Intuitive, straightforward resources anyone can customize.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <h2>Ready to create something better?</h2>
+      <p>Explore digital resources designed to make your workflow faster, cleaner, and more professional.</p>
+      <button class="btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Browse Products</button>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <h3 class="faq-question">What are digital products?</h3>
+          <div class="faq-answer">Digital products are downloadable resources like templates, guides, and tools that you can access immediately after purchase. They're designed to help you work faster and create better.</div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question">How do I access my purchase?</h3>
+          <div class="faq-answer">After purchase, you'll receive a download link via email. Your files are ready to use immediately and you can access them anytime from your account.</div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question">Can I customize the templates?</h3>
+          <div class="faq-answer">Yes. All our templates are designed to be customized. You can modify colors, text, images, and layout to match your brand and needs.</div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question">Are the products beginner-friendly?</h3>
+          <div class="faq-answer">Absolutely. Our resources are designed for creators of all skill levels. Each product includes clear instructions and is built with simplicity in mind.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>NightByte ✦</h3>
+        <p>Digital products for creators.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // FAQ Accordion
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', function() {
+        const item = this.parentElement;
+        item.classList.toggle('open');
+      });
+    });
+
+    // Smooth scroll for navigation
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
